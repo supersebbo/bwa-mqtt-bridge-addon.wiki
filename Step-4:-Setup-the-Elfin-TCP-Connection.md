@@ -34,4 +34,4 @@ If the test is successful you should see some gibberish data filling the termina
 
 If the nc command quits with no output, the test has failed. If the ping test above was working, this is almost certainly a firewall blocking the TCP port of the Elfin. 
 
-Congratulations, you can now move on to the final step, installing the Home Assistant Add On. 
+Congratulations, if you got data from the `nc` command you can now move on to the final step, installing the Home Assistant Add On. 
