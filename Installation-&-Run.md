@@ -5,6 +5,7 @@
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/a8ca5108-aee2-43a5-ac0b-40a00c2b0289)
 
 4. Click the Install Button on the addon.
+
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/44d2ef4c-efce-4b43-82dc-e6e6e9fab300)
 
 5. WAIT patiently for the addon to build, this will take quite a while as it has to pull a lot of dependecies for Ruby and install them.  Keep this tab open so you can see when it finishes (the spinner will stop spinning).  Up to 20 minutes in some cases depending on the power of your HA system.
