@@ -12,7 +12,7 @@
  
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/78b8d98d-36d4-44f3-9486-0c1103d1fae8)
 
-6. Once the installation completes it will take you to the add-on control page (if not, navigate here from Settings->Addons->BWA MQTT Link)
+6. Once the installation completes it will take you to the add-on control page (if not, navigate here from Settings->Addons->BWA MQTT Bridge)
 
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/2863f016-77a6-4fbc-91c0-7d38dec36563)
 
@@ -21,7 +21,7 @@
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/8b56bbc6-0a45-48e2-ad76-c228c9b7ca43)
 
 8. Go back to the Info tab and 'Start' the addon. 
-9. Go to the Log tab and verify the addon started, you should see the folloing (CAUTION - currently contains MQTT password for debugging purposes)
+9. Go to the Log tab and verify the addon started, you should see the following (CAUTION - currently contains MQTT password for debugging purposes)
 
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/a2ef0cec-262d-4afe-8a27-25d9b234db26)
 
