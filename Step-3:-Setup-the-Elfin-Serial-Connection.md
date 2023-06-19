@@ -11,6 +11,9 @@ STOP.  Before moving onto the next section, check your work.
 
 1. Open the Eflin Web UI again. 
 2. Navigate to the `Status` Page (home page).
-3. Look at the `Serial Port State` section.  You should see some Received Bytes and Received Frames counters here, these should be non-zero and should be steadily incrementing. If they are not incrementing, try performing some actions on your Spa System like turning the pumps on/off this should always send some data. If you see zero values here or nothing incrementing, go back to Step 1 and verify all of your wiring and connections - repeat the initial steps until you see this working. 
+3. Look at the `Serial Port State` section.  You should see some Received Bytes and Received Frames counters here, these should be non-zero and should be steadily incrementing. 
+![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/e45d096a-0dc6-413f-a4b6-7faed7959c8c)
+
+If they are not incrementing, try performing some actions on your Spa System like turning the pumps on/off this should always send some data. If you see zero values here or nothing incrementing, go back to Step 1 and verify all of your wiring and connections - repeat the initial steps until you see this working. 
 
 Congratulations you've completed Step 3, move on to Step 4. 
