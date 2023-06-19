@@ -1,4 +1,4 @@
-Now you have the Elfin serial connection working, it is time to brigde the Serial data over to a TCP server so it can be accessed by Home Assistant and other services. 
+Now you have the Elfin serial connection working, it is time to bridge the Serial data over to a TCP server so it can be accessed by Home Assistant and other services. 
 
 1. Open the Elfin Web UI and login. 
 2. Navigate to the `Communication Settings` page from the left menu. 
