@@ -1,6 +1,7 @@
 1. Follow the instructions at https://developers.home-assistant.io/docs/add-ons/tutorial at the very top (before step 1) to ensure you have file-system access to your HA instance.
 2. Copy/clone the files in the repo to the /addons/bwa-mqtt-bridge directory on your HA instance (make the dir if it's the first time).
-3. Go to the Add-on Store in Home Assistant and click the BWA MQTT Bridge addon from the local addons section - you may need to 'Check for updates' from the top right menu to refresh the list.  If it doesn't show up - you've done something wrong in the steps above - verify. 
+3. Go to the Add-on Store in Home Assistant and click the BWA MQTT Bridge addon from the local addons section - you may need to 'Check for updates' from the top right menu to refresh the list.  If it doesn't show up - you've done something wrong in the steps above - verify.
+
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/a8ca5108-aee2-43a5-ac0b-40a00c2b0289)
 4. Click the Install Button on the addon.
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/44d2ef4c-efce-4b43-82dc-e6e6e9fab300)
