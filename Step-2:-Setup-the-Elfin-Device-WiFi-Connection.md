@@ -1,10 +1,10 @@
-Now you have your Elfin Device physicall installed and powered, you need to setup the Wifi options to join it to your home network. 
+Now you have your Elfin Device physically installed and powered, you need to setup the Wifi options to join it to your home network. 
 
 1. Power on the Elfin (check the lights on the port are active)
 2. Use a device that you can physically locate near the Elfin for the next few steps. 
 3. From new/factory default the Elfin device runs it's own Wifi network to connect and configure. Open your device Wifi settings and find the Elfin network it will be named something like `EW11_D650`.  You may get some warnings about the connection not having internet access, this is fine and expected. 
 4. Open a browser and enter the URL: `10.10.100.254`.  If this does not work, verify the Elfin is powered, verify your device is on the Elfin network, if it still fails reset the Elfin. 
-5. Login to the Elfin web UI with the default username `admin` and password `elfin`.
+5. Login to the Elfin web UI with the default username `admin` and password `admin`.
 6. Navigate to the `System Settings` section from the left menu. 
 7. In the Wifi Settings section set the WiFi mode to STA, enter the SSID and Network Key of your preferred Wifi Network.  DOUBLE CHECK these entries (you can reveal the network key by clicking the eye icon). Getting the settings wrong at this step can make your Elfin inaccessible. 
 ![image](https://github.com/supersebbo/bwa-mqtt-bridge-addon/assets/29370445/1d88ba3e-b905-4a26-8c57-52ba0ed7b5ab)
